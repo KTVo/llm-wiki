@@ -97,6 +97,9 @@ Git can track the Markdown extracts, scripts, settings and study notes. It ignor
 
 ### Prompt 1 — Plan the wiki
 ```
+
+OPTIONAL: FOR CHAPTERS {START_CHAPTER_NUMBER} TO {END_CHAPTER_NUMBER} ONLY! DO THE FOLLOWING:
+
 Read and follow AGENTS.md and Wiki/AGENTS.md.
 
 Our goal is to build a comprehensive, interconnected
@@ -144,6 +147,8 @@ Present the complete plan for my approval.
 ```
 ### Prompt 2 — Build the wiki
 ```
+OPTIONAL: FOR CHAPTERS {START_CHAPTER_NUMBER} TO {END_CHAPTER_NUMBER} ONLY! DO THE FOLLOWING:
+
 I approve the proposed all the chapters ingestion plan
 and all listed file paths.
 
@@ -171,6 +176,8 @@ completed and any remaining uncertainties.
 
 ### Prompt 3 — Validate the wiki
 ```
+OPTIONAL: FOR CHAPTERS {START_CHAPTER_NUMBER} TO {END_CHAPTER_NUMBER} ONLY! DO THE FOLLOWING:
+
 Perform a comprehensive read-only audit of all the chapters.
 
 Check for:
