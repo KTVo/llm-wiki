@@ -92,3 +92,100 @@ Unpack the [clean starter](llm-wiki-starter.zip) into a new directory. Fill in i
 ## Sync between computers
 
 Git can track the Markdown extracts, scripts, settings and study notes. It ignores book PDFs, converter fingerprints, virtual environments and Obsidian's local workspace layout. Review what you commit and push before switching computers. The extracts contain book text, so keep the repository private unless you have permission to share it.
+
+## Used Prompts
+
+### Prompt 1 — Plan the wiki
+```
+Read and follow AGENTS.md and Wiki/AGENTS.md.
+
+Our goal is to build a comprehensive, interconnected
+second brain based on Head First C#, 5th Edition.
+
+Read the following:
+- Wiki/wiki/index.md
+- Wiki/wiki/book-map.md
+- Wiki/wiki/log.md
+- All templates under Wiki/templates/
+
+Analyze all extracted Markdown files under:
+Wiki/raw/books/head-first-csharp-5e/extracts/ch01/
+
+Use original.pdf to verify information whenever necessary.
+
+Identify:
+1. Learning objectives.
+2. Important C# concepts and terminology.
+3. Code examples and their explanations.
+4. Exercises and practice opportunities.
+5. Relationships between concepts.
+6. Prerequisites and learning dependencies.
+7. Common mistakes and misconceptions.
+8. Material requiring visual verification.
+
+Propose a complete Chapter 1 ingestion plan.
+
+For each proposed note, include:
+- Filename and path
+- Purpose
+- PDF and printed page ranges
+- Related concepts
+- Dependencies
+- Estimated number of notes
+
+Follow the existing templates and naming conventions.
+Avoid duplicate or unnecessarily fragmented notes.
+Prioritize understanding, knowledge retention and
+interconnected learning.
+
+Do not modify any files yet.
+Present the complete plan for my approval.
+
+```
+### Prompt 2 — Build the wiki
+```
+I approve the proposed Chapter 1 ingestion plan
+and all listed file paths.
+
+Proceed with creating the wiki notes for Chapter 1.
+
+Follow AGENTS.md and Wiki/AGENTS.md.
+
+Ensure every note includes:
+- Appropriate YAML metadata
+- Clear explanations in your own words
+- Relevant PDF citations
+- Meaningful Obsidian wikilinks
+- Original examples where appropriate
+- Active recall questions
+- Related concepts and learning dependencies
+
+Update the index, book map and activity log.
+
+Preserve all raw files and templates.
+
+Verify all links, citations and metadata upon completion.
+Report the files created, concepts identified, coverage
+completed and any remaining uncertainties.
+```
+
+### Prompt 3 — Validate the wiki
+```
+Perform a comprehensive read-only audit of Chapter 1.
+
+Check for:
+- Broken links
+- Missing citations
+- Unsupported claims
+- Duplicate concepts
+- Missing learning objectives
+- Incorrect YAML metadata
+- Incomplete page coverage
+- Missing relationships between concepts
+- Contradictions and inaccuracies
+
+Compare the wiki against the raw extracts and original PDF.
+
+Provide a structured report with recommended corrections.
+Do not modify any files.
+```
