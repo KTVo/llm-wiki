@@ -100,6 +100,8 @@ Git can track the Markdown extracts, scripts, settings and study notes. It ignor
 
 OPTIONAL: FOR CHAPTERS {START_CHAPTER_NUMBER} TO {END_CHAPTER_NUMBER} ONLY! DO THE FOLLOWING:
 
+Except for the chapters that are already there, do the following.
+
 Read and follow AGENTS.md and Wiki/AGENTS.md.
 
 Our goal is to build a comprehensive, interconnected
@@ -112,7 +114,7 @@ Read the following:
 - All templates under Wiki/templates/
 
 Analyze all extracted Markdown files under:
-Wiki/raw/books/head-first-csharp-5e/extracts/ch01/
+Wiki/raw/books/head-first-csharp-5e/extracts/ch{CHAPTER_NUMBER}/
 
 Use original.pdf to verify information whenever necessary.
 
@@ -149,6 +151,8 @@ Present the complete plan for my approval.
 ```
 OPTIONAL: FOR CHAPTERS {START_CHAPTER_NUMBER} TO {END_CHAPTER_NUMBER} ONLY! DO THE FOLLOWING:
 
+Except for the chapters that are already there, do the following.
+
 I approve the proposed all the chapters ingestion plan
 and all listed file paths.
 
@@ -177,6 +181,8 @@ completed and any remaining uncertainties.
 ### Prompt 3 — Validate the wiki
 ```
 OPTIONAL: FOR CHAPTERS {START_CHAPTER_NUMBER} TO {END_CHAPTER_NUMBER} ONLY! DO THE FOLLOWING:
+
+Except for the chapters that are already there, do the following.
 
 Perform a comprehensive read-only audit of all the chapters.
 
