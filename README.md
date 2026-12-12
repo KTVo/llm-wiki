@@ -123,7 +123,7 @@ Identify:
 7. Common mistakes and misconceptions.
 8. Material requiring visual verification.
 
-Propose a complete Chapter 1 ingestion plan.
+Propose a complete for all chapters ingestion plan.
 
 For each proposed note, include:
 - Filename and path
@@ -144,10 +144,10 @@ Present the complete plan for my approval.
 ```
 ### Prompt 2 — Build the wiki
 ```
-I approve the proposed Chapter 1 ingestion plan
+I approve the proposed all the chapters ingestion plan
 and all listed file paths.
 
-Proceed with creating the wiki notes for Chapter 1.
+Proceed with creating the wiki notes for Call the chapters.
 
 Follow AGENTS.md and Wiki/AGENTS.md.
 
@@ -171,7 +171,7 @@ completed and any remaining uncertainties.
 
 ### Prompt 3 — Validate the wiki
 ```
-Perform a comprehensive read-only audit of Chapter 1.
+Perform a comprehensive read-only audit of all the chapters.
 
 Check for:
 - Broken links
