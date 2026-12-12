@@ -1,0 +1,2 @@
+markitdown[all]==0.1.10
+pypdf==7.3.1

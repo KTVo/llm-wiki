@@ -1,0 +1,129 @@
+HEAD FIRST C#  |  STUDY WIKI
+Windows, macOS and Linux
+
+01  Open the wiki
+=================
+Read existing notes
+Open the Wiki folder as an Obsidian vault. Start with Start Here.md, then open
+wiki/index.md to browse by question or wiki/book-map.md to study in order.
+You can read the Markdown in a text editor without installing Python.
+
+Connect the book
+For PDF links, verification or extraction, place your local copy of Head First
+C#, 5th Edition at this exact path relative to the repository root.
+    Wiki/raw/books/head-first-csharp-5e/original.pdf
+Keep the capital W in Wiki. The folder wiki inside it is lowercase. Git ignores
+book PDFs and the converter fingerprint. Transfer the PDF separately when you
+switch computers.
+
+Choose a starting point
+If extracts are already present, skip to step 03. To create missing extracts,
+go to step 02. The converter reads this edition's bookmarks. It does not
+generate study notes or update the book map.
+
+Find the evidence
+The first extract covers PDF pages 43 through 46. Open it from the vault and
+follow the link for PDF 46 to check printed page 4.
+    raw/books/head-first-csharp-5e/extracts/ch01/p0043-0046.md
+The cover counts as PDF page 1. Use the label on each page to find its printed
+number. A single offset will not work throughout the book.
+
+02  Extract the book
+====================
+Before you run anything
+Use Python 3.10 or newer with venv and pip. Open a terminal in the repository
+root, where scripts and Wiki are siblings. Create a fresh .venv on each
+computer. Skip the first command if a working local environment already exists.
+The converter only needs pypdf. The full Settings/Python/requirements.txt
+also includes MarkItDown for other workflows.
+
+Windows PowerShell
+    python -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install pypdf==7.3.1
+    .\.venv\Scripts\python.exe scripts/convert_book.py --dry-run
+    .\.venv\Scripts\python.exe scripts/convert_book.py --unit ch01
+    .\.venv\Scripts\python.exe scripts/convert_book.py
+
+macOS or Linux terminal
+    python3 -m venv .venv
+    .venv/bin/python -m pip install pypdf==7.3.1
+    .venv/bin/python scripts/convert_book.py --dry-run
+    .venv/bin/python scripts/convert_book.py --unit ch01
+    .venv/bin/python scripts/convert_book.py
+
+Choose one conversion command
+Use --dry-run to preview without writing files. Use --unit ch01 for Chapter 1
+or omit both options for the full book. You can combine --dry-run and --unit.
+Available units are front, intro, ch01 through ch12, lab01 through lab06,
+closing and index.
+
+Check the result
+For this copy, expect 250 Markdown files across 837 pages, including 19 files
+for Chapter 1. Each file contains one to four pages. Pages 1 and 2 have no
+extracted text. Inspect those pages and any unclear code or diagrams in the PDF.
+
+03  Study one section
+=====================
+Locate the next gap
+Check Wiki/wiki/book-map.md. With no verified coverage, begin Chapter 1 at
+PDF 43. Check whether setup on PDF 46 needs a separate note. Read neighboring
+files if an explanation crosses a file boundary.
+
+Ask for a proposal
+Paste this prompt into your coding assistant from the repository root.
+    Read AGENTS.md, Wiki/AGENTS.md and Wiki/wiki/index.md.
+    Find the next uncovered section in Wiki/wiki/book-map.md.
+    Read its extracts and check the original PDF. Propose one
+    source note, useful concept links and navigation changes.
+    List each path, page range and uncertainty. Do not edit.
+
+Review the evidence
+Check PDF links, printed labels and code indentation. Keep notes in your own
+words. A source note explains one section. A concept links a reusable idea to
+its evidence. Save an answer only when you need to revisit a question.
+Flag uncertain claims as needs-review. Verified means the claim was checked
+against the book. Record separately whether example code was run.
+
+Approve a specific batch
+Approve only the paths you reviewed. For new coverage include wiki/index.md,
+wiki/book-map.md and wiki/log.md inside the vault. Verify the links and the
+next uncovered page. Keep edits in Wiki/wiki/ and leave extracts unchanged.
+
+Test recall
+Close the source note. Explain the idea or predict the result of a small code
+change. Then check the cited page. Wiki/Prompts.md has more study prompts.
+
+04  Sync and troubleshoot
+=========================
+Move to another computer
+Before switching, check that your chosen Git commit includes the scripts,
+settings, study notes and extracts. Review the staged paths before pushing.
+    git status --short
+    git diff --cached --stat
+    git ls-files -- scripts/convert_book.py Settings/Python/requirements.txt
+    git ls-files -- "Wiki/raw/books/*/extracts/*.md"
+Staged files reach another clone only after a commit and push. The extracts
+contain book text. Keep access private unless you have permission to share it.
+On the other computer, clone or pull the same branch, restore your local PDF
+and open Wiki in Obsidian. Repeat step 02 only if you need the converter.
+
+Missing PDF or broken links
+Check the exact filename and capitalization from step 01. Open Wiki as the
+vault root. If the PDF is missing, you can browse existing notes but cannot
+verify page citations or regenerate extracts.
+
+Missing pypdf or venv
+Run the install command from step 02 with the same interpreter that will run
+the script. On Linux, install your distribution's Python venv package if
+environment creation reports that venv or ensurepip is unavailable.
+
+Unexpected bookmarks or differing files
+Confirm the edition, PDF and pinned pypdf version. A normal rerun fills gaps
+and leaves matching files untouched. The converter stops if the fingerprint
+or an existing file differs. Earlier files may already have been written.
+Preserve both copies and compare them before deciding how to reconcile them.
+Do not delete the fingerprint to bypass the check.
+
+Odd text or missing diagrams
+The converter extracts text without OCR. Check the original page visually.
+Record the page and uncertainty before using that passage in a study note.

@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# The converter compares UTF-8 bytes on reruns across operating systems.
+Wiki/raw/books/**/extracts/**/*.md text eol=lf
