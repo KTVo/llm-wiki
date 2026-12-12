@@ -1,3 +1,76 @@
-# Ignore all books and their contents
-/raw/books/
-/Wiki/raw/books
+# Local book originals and converter fingerprints. Keep Markdown extracts.
+/raw/books/**/*.[pP][dD][fF]
+/Wiki/raw/books/**/*.[pP][dD][fF]
+/raw/books/**/extracts/original.sha256
+/Wiki/raw/books/**/extracts/original.sha256
+
+# Python environments and bytecode
+.venv/
+venv/
+env/
+.env/
+__pycache__/
+*.py[cod]
+*$py.class
+__pypackages__/
+
+# Python packaging, testing and development caches
+/build/
+/dist/
+*.egg-info/
+*.egg
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# Local environment settings and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Obsidian device state. Keep shared vault settings.
+/Wiki/.obsidian/workspace.json
+/Wiki/.obsidian/workspace-mobile.json
+/Wiki/.obsidian/cache/
+/Wiki/.obsidian/plugins/*/data.json
+/Wiki/.trash/
+
+# Editors and local build artifacts
+.idea/
+.vs/
+.vscode/
+*.suo
+*.csproj.user
+*.sln.user
+node_modules/
+*.swp
+*.swo
+*~
+
+# Windows, macOS and temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+*.log
+*.tmp
+*.bak
+~$*
