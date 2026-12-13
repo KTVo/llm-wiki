@@ -5,20 +5,20 @@ book: head-first-csharp-5e
 ---
 # Book coverage
 
-**Next in order** · Begin Chapter 2 at [[raw/books/head-first-csharp-5e/original.pdf#page=107|PDF 107, printed page 65]] and compare [[raw/books/head-first-csharp-5e/extracts/ch02/p0107-0110|the opening extract]] with the PDF.
+**Next in order** · Begin Chapter 4 at [[raw/books/head-first-csharp-5e/original.pdf#page=231|PDF 231]] and compare the first extract with the PDF.
 
 Ranges follow the local [[raw/books/head-first-csharp-5e/original.pdf|PDF bookmarks]] and include both endpoints. Page 1 is the cover. Check printed labels separately. Only pages listed under “Covered” have verified [[wiki/index|section notes]]. A dash means no coverage yet.
 
 | Unit | PDF pages | Covered |
 | --- | --- | --- |
-| Front matter | 1–30 | — |
-| Introduction | 31–42 | — |
+| Front matter | 1–30 | 1–30 (printed i–xxviii) |
+| Introduction | 31–42 | 31–42 (printed xxix–xl) |
 | Chapter 1 | 43–106 | 43–106 (printed 1–64) |
-| Chapter 2 | 107–152 | — |
-| Unity lab 1 | 153–168 | — |
-| Chapter 3 | 169–230 | — |
+| Chapter 2 | 107–152 | 107–152 (printed 65–110) |
+| Unity lab 1 | 153–168 | 153–168 (printed 111–126) |
+| Chapter 3 | 169–230 | 169–230 (printed 127–188) |
 | Chapter 4 | 231–298 | — |
-| Unity lab 2 | 299–312 | — |
+| Unity lab 2 | 299–312 | 299–312 (printed 257–270) |
 | Chapter 5 | 313–366 | — |
 | Chapter 6 | 367–444 | — |
 | Unity lab 3 | 445–456 | — |
