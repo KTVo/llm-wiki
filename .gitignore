@@ -1,8 +1,11 @@
 # Local book originals and converter fingerprints. Keep Markdown extracts.
+Modelfile
 /raw/books/**/*.[pP][dD][fF]
 /Wiki/raw/books/**/*.[pP][dD][fF]
 /raw/books/**/extracts/original.sha256
 /Wiki/raw/books/**/extracts/original.sha256
+/raw/books/**/original.txt
+/Wiki/raw/books/**/original.txt
 
 # Python environments and bytecode
 .venv/
@@ -47,6 +50,7 @@ htmlcov/
 # Obsidian device state. Keep shared vault settings.
 /Wiki/.obsidian/workspace.json
 /Wiki/.obsidian/workspace-mobile.json
+/Wiki/.obsidian/graph.json
 /Wiki/.obsidian/cache/
 /Wiki/.obsidian/plugins/*/data.json
 /Wiki/.trash/
