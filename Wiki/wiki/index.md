@@ -245,6 +245,70 @@ Learn how the betting game works, and how AI chatbots can generate code.
 - [[wiki/sources/ch03-p0226-0229-betting-game-ai-chatbots-and-prompt-engineering|The betting game, AI chatbots and prompt engineering]] · PDF 226–229 · printed 184–187
 - [[wiki/sources/ch03-p0230-0230-csharp-interactive-window-csi-and-bullet-points|C# Interactive window, csi and chapter bullet points]] · PDF 230 · printed 188
 
+### Chapter 4 · Managing your app's data
+
+Work through data types, casting, references, arrays, the Random class, Grid layout, and semantic properties.
+
+#### 1 · Opening and data types
+
+Learn the chapter's central theme and the eight integer types.
+
+- [[wiki/sources/ch04-p0231-0237-opening-and-data-types|Chapter opening, Owen the game master, and integer types]] · PDF 231–237 · printed 189–195
+
+#### 2 · Floating-point and other types
+
+Learn the three floating-point types and the bool, char and string types.
+
+- [[wiki/sources/ch04-p0238-0241-float-double-decimal-and-bool-char-string|Float, double, decimal, bool, char and string]] · PDF 238–241 · printed 196–199
+
+#### 3 · Casting and method parameters
+
+Learn casting, method parameter compatibility, and the AbilityScoreCalculator project.
+
+- [[wiki/sources/ch04-p0242-0247-casting-and-method-parameters|Casting, method parameters and the AbilityScoreCalculator project]] · PDF 242–247 · printed 200–205
+
+#### 4 · The Case of the Operator Oddity
+
+Investigate a debugger scenario with breakpoints, watch and step over.
+
+- [[wiki/sources/ch04-p0248-0251-case-of-the-operator-oddity|The Case of the Operator Oddity debugger investigation]] · PDF 248–251 · printed 206–209
+
+#### 5 · Decimal precision and references
+
+Learn decimal precision and references/garbage collection.
+
+- [[wiki/sources/ch04-p0252-0257-decimal-precision-and-references|Decimal precision and references/garbage collection]] · PDF 252–257 · printed 210–215
+
+#### 6 · The Dog class and reference reassignment
+
+Learn reference reassignment and the Elephant swap exercise.
+
+- [[wiki/sources/ch04-p0258-0265-dog-class-and-reference-reassignment|The Dog class, reference reassignment and the Elephant swap exercise]] · PDF 258–265 · printed 216–223
+
+#### 7 · The Elephant class and the this keyword
+
+Learn the Elephant class and the this keyword.
+
+- [[wiki/sources/ch04-p0266-0278-elephant-class-and-this-keyword|The Elephant class and the this keyword]] · PDF 266–278 · printed 224–236
+
+#### 8 · Arrays, Length and null
+
+Learn arrays, the Length property, and null.
+
+- [[wiki/sources/ch04-p0279-0284-arrays-length-and-null|Arrays, Length and null]] · PDF 279–284 · printed 237–242
+
+#### 9 · string? type, the Random class and the Grid control
+
+Learn the string? type, the Random class, and the Grid control.
+
+- [[wiki/sources/ch04-p0285-0291-string-type-random-class-and-grid-control|string? type, the Random class and the Grid control]] · PDF 285–291 · printed 243–249
+
+#### 10 · The Sloppy Joe's menu app and semantic properties
+
+Learn the Sloppy Joe's menu app, the MenuItem class, and semantic properties/accessibility.
+
+- [[wiki/sources/ch04-p0292-0298-sloppy-joes-menu-app-and-semantic-properties|The Sloppy Joe's menu app, MenuItem class and semantic properties]] · PDF 292–298 · printed 250–256
+
 ## Concepts
 
 - **Projects and workflow** · [[wiki/concepts/dotnet-project-templates|.NET projects and templates]] · [[wiki/concepts/incremental-development|Incremental development]] · [[wiki/concepts/build-errors-and-logic-bugs|Build errors and logic bugs]]
